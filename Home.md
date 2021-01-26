@@ -1,0 +1,6 @@
+## MTEC 1005 - Physical Computing Skills Lab Wiki
+Welcome to the our class's wiki!   
+   
+More will be uploaded here throughout this week so check back soon.   
+
+Here is the Zoom link for our class: https://us02web.zoom.us/j/87182389372?pwd=cG1obUorazhsR1kxd25jOVphRW1vUT09
