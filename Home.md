@@ -1,7 +1,5 @@
 ## MTEC 1005 - Physical Computing Skills Lab Wiki
 Welcome to the our class's wiki!   
-   
-More will be uploaded here throughout this week so check back soon.   
 
 Here is the link to our [class syllabus.](https://github.com/entertainmenttechnology/Corn-MTEC1005-Spring2021/wiki/Syllabus)
 
