@@ -53,4 +53,8 @@ Does physical computing _always_ involve human-centered interfaces?
 
 ## SESSION 3 
 ### LAB     
-2/16: [LAB: MAKING LIGHT](https://drive.google.com/file/d/1XU4CFjBYgJcgJVTU37x9eca0TVvn6i4I/view?usp=sharing)
+2/16: [LAB: MAKING LIGHT](https://drive.google.com/file/d/1XU4CFjBYgJcgJVTU37x9eca0TVvn6i4I/view?usp=sharing)    
+
+## SESSION 4
+### LAB     
+2/23: [LAB: BUTTONS](https://drive.google.com/file/d/1lksXIuTQWHKMczm2ytj764_YpuDyGry3/view?usp=sharing)   
