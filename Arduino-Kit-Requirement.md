@@ -14,7 +14,7 @@ There are two ways of purchasing the kit:
 (1) [Solderless Breadboard - 830 Tie Points](https://www.digikey.com/product-detail/en/239/1528-2143-ND/7244929) (half-sized breadboard also ok, full-sized more ideal)    
 (10) [220 Ohms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J220R/A141517CT-ND/9648730)    
 (10) [1 kOhms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J1K0/A105935CT-ND/3477498)    
-(10) [10 kOhms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J10K/A105985CT-ND/3477584)    
+(10) [10 kOhms ±5% Through Hole Resistor](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT10K0/1741265)    
 (3) [White LED](https://www.digikey.com/product-detail/en/C512A-WNN-CZ0B0152/C512A-WNN-CZ0B0152CT-ND/6138557), (3) [Red LED](https://www.digikey.com/product-detail/en/C503B-RCN-CW0Z0AA2/C503B-RCN-CW0Z0AA2CT-ND/6138549), (3) [Green LED](https://www.digikey.com/product-detail/en/C503B-GCN-CY0C0792/C503B-GCN-CY0C0792CT-ND/6138541), (3) [Blue LED](https://www.digikey.com/product-detail/en/C503B-BAN-CZ0A0452/C503B-BAN-CZ0A0452CT-ND/6138533) (or any color assortment totaling 12 LEDs, 3mm or 5mm, through hole. [Alternative Green LED](https://www.digikey.com/product-detail/en/cree-inc/C503B-GAN-CB0F0791/C503B-GAN-CB0F0791-ND/1922938))    
 (1) [Piezo Transducer](https://www.digikey.com/product-detail/en/TP124005-2/2104-TP124005-2CT-ND/10288171)    
 (1) [10k Ohm Potentiometer](https://www.digikey.com/product-detail/en/P160KN2-0QA25B10K/987-1715-ND/5957459)    
